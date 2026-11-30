@@ -1,6 +1,6 @@
 ### Valérian Darmenté
  
-Quant developer · MSc Engineering · Paris<br>
+Quantitative developer · MSc Engineering · Paris<br>
 
 **Projects**
  
