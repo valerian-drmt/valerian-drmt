@@ -1,7 +1,7 @@
 ### Valérian Darmenté
  
 Quant developer · FX options & volatility · Paris<br>
-MSc Engineering, ECE Paris (2025) · FX options intern at Natixis
+MSc Engineering
  
 **Projects**
  
