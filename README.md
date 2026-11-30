@@ -1,1 +1,15 @@
-<h2 align="center">Valérian Darmenté</h2> <p align="center"> <b>Quant developer</b> · FX options & volatility · Paris<br> <sub>MSc Engineering, ECE Paris (2025) · FX options intern at Natixis</sub> </p> <p align="center"> <a href="https://valeriandarmente.dev/fx-volatility-trading-system/"><img src="https://raw.githubusercontent.com/valerian-drmt/fx-volatility-trading-system/main/docs/pictures/dashboard.png" width="720" alt="FX volatility trading desk"></a> </p> <table><tr> <td width="50%" valign="top"><b>📈 FX Volatility Trading System</b><br>EUR/USD options desk: SVI/SSVI and GARCH vol surface, GMM regimes, PCA signals, delta-hedged execution, greeks and P&L attribution. 12 containers on AWS, ~730 tests.<br><a href="https://github.com/valerian-drmt/fx-volatility-trading-system">Repo</a> · <a href="https://valeriandarmente.dev/fx-volatility-trading-system/">Live demo</a></td> <td width="50%" valign="top"><b>🎲 QuantCodex</b><br>Probability games solved with proofs of the optimal strategy, notes on pricing and microstructure, 300+ quant problems with worked solutions.<br><a href="https://github.com/valerian-drmt/quantcodex">Repo</a> · <a href="https://valerian-drmt.github.io/quantcodex/">Site</a></td> </tr></table> <p align="center"> <sub>Python · numpy · scipy · scikit-learn · FastAPI · PostgreSQL · Redis · React · TypeScript · Docker · AWS</sub><br> <a href="https://www.linkedin.com/in/val%C3%A9rian-darment%C3%A9/">LinkedIn</a> · <a href="https://valeriandarmente.dev">valeriandarmente.dev</a> </p>
+### Valérian Darmenté
+ 
+Quant developer · FX options & volatility · Paris<br>
+MSc Engineering, ECE Paris (2025) · FX options intern at Natixis
+ 
+**Projects**
+ 
+- **FX Volatility Trading System**: EUR/USD options desk with vol surface, regimes, PCA signals, delta-hedged execution and risk. [Site](https://valeriandarmente.dev/fx-volatility-trading-system/) · [Repo](https://github.com/valerian-drmt/fx-volatility-trading-system)
+- **QuantCodex**: probability games, notes on pricing and microstructure, and quant problems with worked solutions. [Site](https://valerian-drmt.github.io/quantcodex/) · [Repo](https://github.com/valerian-drmt/quantcodex)
+**Skills**
+ 
+- **Quant:** options pricing, volatility modelling (SVI/SSVI, GARCH, HAR-RV), greeks and risk, PCA, GMM
+- **Languages:** Python, TypeScript, SQL
+- **Stack:** numpy, scipy, scikit-learn, FastAPI, PostgreSQL, Redis, React, Docker, AWS, GitHub Actions
+ 
