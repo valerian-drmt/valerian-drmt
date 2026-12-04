@@ -9,5 +9,5 @@ Quantitative developer · MSc Engineering · Paris<br>
 
 **Skills**
  
-- **Languages:** Python, SQL, Java, C#, VBA
+- **Languages:** Python, Java, C#, SQL, VBA, 
  
